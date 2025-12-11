@@ -1,0 +1,53 @@
+.grid-box {
+    display: grid;
+    text-align: center;
+    width: fit-content;
+    grid-gap: .5rem;
+    grid-template-columns: auto;
+    background-color: #c1c1c1;
+    padding: 1rem;
+}
+
+* {
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    color: gainsboro;
+}
+
+body {
+    display: grid;
+    justify-content: center;
+}
+header, aside, div, footer {
+    justify-self: center;
+    justify-self: stretch;
+    padding: .2rem 1.5rem;
+    border-radius: 4px;
+}
+
+header {
+    background-color: #a41850;
+}    
+
+aside {
+    background-color: #2187cb;
+}
+
+div {
+    background-color: #f03d76;
+    padding: .5rem 1rem;
+}
+
+footer {
+    background-color: #feaa34;
+}
+
+.column-container {
+    display: grid;
+    background-color: rgb(7, 198, 112);
+    font-size: .5rem;
+    padding: .5rem 1rem;
+    gap: .5rem;
+    border-radius: 4px;
+
+}
