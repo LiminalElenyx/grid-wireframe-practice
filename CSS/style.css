@@ -8,11 +8,11 @@
 .grid-box {
     display: grid;
     text-align: center;
-    width: fit-content;
     grid-gap: .5rem;
-    grid-template-columns: auto;
+    justify-items: stretch;
     background-color: #c1c1c1;
     padding: 1rem;
+    width: 90vw;
 }
 
 * {
