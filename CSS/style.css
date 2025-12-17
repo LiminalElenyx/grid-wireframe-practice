@@ -1,3 +1,10 @@
+.article-title {
+    display: none;
+    margin: 0;
+    text-align: center;
+
+}
+
 .grid-box {
     display: grid;
     text-align: center;
@@ -18,24 +25,30 @@ body {
     display: grid;
     justify-content: center;
 }
-header, aside, div, footer {
-    justify-self: center;
+header, aside, footer {
     justify-self: stretch;
     padding: .2rem 1.5rem;
     border-radius: 4px;
+    text-align: center;
+
 }
 
 header {
     background-color: #a41850;
 }    
 
-aside {
+aside:first-of-type {
     background-color: #2187cb;
 }
 
-div {
+aside:last-of-type {
+    background-color: #3eb0ba;
+}
+
+.column-container > div {
     background-color: #f03d76;
     padding: .5rem 1rem;
+    border-radius: 4px;
 }
 
 footer {
@@ -50,4 +63,47 @@ footer {
     gap: .5rem;
     border-radius: 4px;
 
+}
+
+@media screen and (min-width:992px) {
+    .article-title {
+        display: grid;
+        grid-column: 1 / -1;
+        place-items: center;
+
+        
+    }
+    .grid-box {
+       grid-template-columns: auto 1fr auto;
+       grid-template-rows: 1fr 4fr 1fr;
+       min-height: 60vh;
+  
+    }
+    
+    header, footer {
+        display: grid;
+        grid-column: 1 / -1;
+        place-items: center;
+      
+    }
+
+    .column-container {
+        height: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 3fr 2fr;
+        gap: .5rem;        
+    }
+
+    .column-container > div {
+        grid-row: 2;
+        display: grid;
+        place-items: center;
+        align-self: stretch;
+    }
+
+    aside {
+        display: grid;
+        place-items: center;
+    }
 }
